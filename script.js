@@ -23,7 +23,7 @@ const CONFIG = {
   pageTitle: "Ahmed & Nehal — Wedding Invitation",
 
   /* ───────────── 3) التاريخ والوقت ───────────── */
-  weddingDate: "2027-09-16T19:00:00+03:00",
+  weddingDate: "2027-01-01T19:00:00+02:00",
   timeZone: "Africa/Cairo",
 
   dateTextOverride: "",

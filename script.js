@@ -33,10 +33,10 @@ const CONFIG = {
   /* ───────────── 4) المكان ───────────── */
   venueName: "Muhammad Ali Palace",
   venueCity: "Shubra, Cairo",
-  mapsLink: "https://www.google.com/maps/search/?api=1&query=Muhammad+Ali+Palace+Shubra+Cairo",
+  mapsLink: "https://maps.app.goo.gl/t1pRALxrv7Ba23FUA?g_st=ac",
 
   /* ───────────── 5) تأكيد الحضور (RSVP) ───────────── */
-  rsvpLink: "https://wa.me/201000000000?text=Hello!%20I%20would%20love%20to%20attend%20the%20wedding",
+  rsvpLink: "https://wa.me/201151044745?text=Hello!%20I%20would%20love%20to%20attend%20the%20wedding",
 
   /* ───────────── 6) الأغنية ───────────── */
 

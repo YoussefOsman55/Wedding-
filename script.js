@@ -15,12 +15,12 @@ const CONFIG = {
   monogram: "",
 
   /* ───────────── 2) النصوص ───────────── */
-  introLine: "Together with their families",
+  introLine: "Together is our favorite place to be",
   inviteLine: "Invite you to join their forever",
   arabicLine: "يا رب تفضل حلاوة سلام أول لقا بايدينا",
-  englishMessage: "As music fills the air and our hearts become one, we invite you to celebrate the beginning of our greatest adventure",
+  englishMessage: "Some melodies stay in the heart forever, just like the love we celebrate tonight as two lives become one.",
   footerText: "We can't wait to celebrate with you",
-  pageTitle: "Farid & Basma — Wedding Invitation",
+  pageTitle: "Ahmed & Nehal — Wedding Invitation",
 
   /* ───────────── 3) التاريخ والوقت ───────────── */
   weddingDate: "2027-09-16T19:00:00+03:00",

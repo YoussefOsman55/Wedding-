@@ -10,8 +10,8 @@
 const CONFIG = {
 
   /* ───────────── 1) الأسماء ───────────── */
-  groomName: "Farid Elmorshdy",
-  brideName: "Basma Elshafai",
+  groomName: "Ahmed Osman",
+  brideName: "Nehal Hossny",
   monogram: "",
 
   /* ───────────── 2) النصوص ───────────── */

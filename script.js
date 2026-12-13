@@ -10,8 +10,8 @@
 const CONFIG = {
 
   /* ───────────── 1) الأسماء ───────────── */
-  groomName: "Ahmed",
-  brideName: "N",
+//  groomName: "Ahmed",
+//  brideName: "N",
   monogram: "",
 
   /* ───────────── 2) النصوص ───────────── */
